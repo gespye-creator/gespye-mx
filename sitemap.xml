@@ -360,5 +360,153 @@
     <loc>https://articulos.gespye.mx/a3/n6/art7/enfoque-social-relaciones-publicas/</loc>
     <lastmod>2026-06-20</lastmod>
   </url>
+<!-- EDICIONES IMPRESAS (2018 - 2026) -->
+  
+  <!-- Año 1 (2018) -->
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a1.2018/impresa.a1n1.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a1.2018/impresa.a1n2.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
 
+  <!-- Año 2 (2019) -->
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a2.2019/impresa.a2n3.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a2.2019/impresa.a2n4.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Año 3 (2020) -->
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a3.2020/impresa.a3n5.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a3.2020/impresa.a3n6.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Año 4 (2021) -->
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a4.2021/edicion.especial.a4n1.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a4.2021/edicion.especial.a4n2.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a4.2021/impresa.a4n7.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a4.2021/impresa.a4n8.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Año 5 (2022) -->
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a5.2022/impresa.a5n9.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a5.2022/impresa.a5n10.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Año 6 (2023) -->
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a6.2023/impresa.a6n11.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a6.2023/impresa.a6n12.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Año 7 (2024) -->
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a7.2024/edicion.especial.a7n1.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a7.2024/edicion.especial.a7n2.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a7.2024/impresa.a7n13.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a7.2024/impresa.a7n14.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Año 8 (2025) -->
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a8.2025/edicion.especial.a8n1.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a8.2025/edicion.especial.a8n2.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a8.2025/impresa.a8n15.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a8.2025/impresa.a8n16.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Año 9 (2026) -->
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a9.2026/edicion.especial.a9n1.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a9.2026/edicion.especial.a9n2.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a9.2026/impresa.a9n17.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://articulos.gespye.mx/impresas/a9.2026/impresa.a9n18.pdf</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
